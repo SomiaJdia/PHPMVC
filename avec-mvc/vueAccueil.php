@@ -4,7 +4,8 @@
 <?php ob_start(); ?>
 <a href="index.php?action=ajouterBillet" class="btn-ajouter">Ajouter un billet</a>
 
-<?php foreach ($billets as $billet): ?>
+<?php foreach ($billets as $billet):
+    /*comm*/ ?>
 <article>
     <header>
         <h1 class="titreBillet"><?= $billet['titre'] ?></h1>
