@@ -1,0 +1,168 @@
+/* Configuration de base pour la hauteur */
+html, body {
+    height: 100%;
+}
+
+body {
+    color: #2c3e50;
+    margin: 0;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Futura-Medium', 'Futura', 'Trebuchet MS', sans-serif;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #667eea;
+    font-size: 2em;
+    font-weight: 600;
+}
+
+.titreBillet {
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.titreBillet:hover {
+    color: #764ba2;
+}
+
+#global {
+    min-height: 100%;
+    background: #ffffff;
+    width: 80%;
+    max-width: 900px;
+    margin: 20px auto;
+    text-align: justify;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    border-radius: 10px;
+}
+
+#contenu {
+    margin-bottom: 30px;
+}
+
+/* Style des articles */
+article {
+    background: #f8f9fa;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
+}
+
+article header {
+    margin-bottom: 15px;
+}
+
+article time {
+    color: #6c757d;
+    font-size: 0.9em;
+    font-style: italic;
+}
+
+article p {
+    color: #495057;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid #e9ecef;
+    margin: 40px 0;
+}
+
+#titreBlog, #piedBlog {
+    text-align: center;
+    padding: 20px 0;
+}
+
+#titreBlog {
+    font-size: 2.5em;
+    color: #667eea;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+#piedBlog {
+    color: #6c757d;
+    font-size: 0.9em;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 2px solid #e9ecef;
+}
+/* ============================
+   STYLE SPÉCIAL POUR FORMULAIRES
+   ============================ */
+
+form {
+    width: 80%;
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+label {
+    font-weight: bold;
+    color: #333;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+    border-color: #6a5acd;
+    outline: none;
+    box-shadow: 0 0 5px rgba(106, 90, 205, 0.3);
+}
+
+input[type="submit"] {
+    background-color: #6a5acd;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #5848c2;
+}
+/* ============================
+   BOUTON "Ajouter un billet" (Page d'accueil)
+   ============================ */
+
+.btn-ajouter {
+    display: inline-block;
+    background-color: #6a5acd;
+    color: white !important;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+    margin: 15px 0;
+}
+
+.btn-ajouter:hover {
+    background-color: #5848c2;
+}
+</style>
